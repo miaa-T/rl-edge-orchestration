@@ -1,6 +1,6 @@
 # RL-based service orchestration for edge inference
 
-Master's thesis for my engineering degree at ESI Algiers, carried out at Ruhr University Bochum in 2025–2026.
+Master's thesis for my engineering degree at ESI Algiers, carried out at Ruhr University Bochum from March to August 2026.
 
 The thesis is my own work. The code lives in the lab's private repository and isn't public, so this repo covers the design, the experiments and the results. I'm happy to walk through the implementation in an interview.
 
